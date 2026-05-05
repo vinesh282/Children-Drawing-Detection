@@ -1,0 +1,34 @@
+{
+  "session_id": 1,
+  "accuracy_mean": 0.0,
+  "accuracy_std": 0.0,
+  "f1_mean": 0.0,
+  "f1_std": 0.0,
+  "cv_scores": [
+    0.0
+  ],
+  "num_samples": 2,
+  "num_features": 33,
+  "feature_importance": {
+    "center_x": 0.0,
+    "center_y": 0.0,
+    "symmetry_score": 0.0,
+    "empty_space": 0.0,
+    "num_objects_composition": 0.0,
+    "edge_density": 0.0,
+    "mean_thickness": 0.0,
+    "thickness_std": 0.0,
+    "num_objects": 0.0,
+    "lbp_uniformity": 0.0,
+    "num_corners": 0.0,
+    "stroke_length_mean": 0.0,
+    "stroke_curvature": 0.0,
+    "has_sun": 0.0,
+    "has_strong_red": 0.0,
+    "red_ratio": 0.0,
+    "blue_ratio": 0.0,
+    "dark_ratio": 0.0,
+    "has_face_like": 0.0,
+    "has_tree_like": 0.0
+  }
+}

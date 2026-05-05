@@ -1,0 +1,2 @@
+prediction_id,image_id,method,predicted_mood,confidence,probabilities_json,rule_details_json,prediction_timestamp,was_correct
+1,1,ml,Happy,54.666666666666664,"{""Happy"": 54.67, ""Angry"": 45.33}",,2026-04-28 17:47:42,1
